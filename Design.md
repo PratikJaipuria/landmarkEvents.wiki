@@ -7,7 +7,7 @@ post events, sells tickets, invites performers and Accept/decline invitation of 
 # Project Design
 
 ## UML Class diagram
-![](https://github.com/PratikJaipuria/landmarkEvents/blob/master/Design/Project%20Design%20-%20Class%20Diagram.jpeg)
+![](https://github.com/PratikJaipuria/landmarkEvents/blob/master/Design/CreatedUML.png)
 
 ## Sequence diagrams
  
